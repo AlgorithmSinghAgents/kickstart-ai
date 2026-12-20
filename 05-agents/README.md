@@ -26,6 +26,10 @@ First check the features, currency and billing commitment. An annual fee divided
 
 </details>
 
+## Try another case
+
+[Handle a flight that costs more than the traveler allows](../casebook/README.md#the-flight-to-portland).
+
 ## Further reading
 
 - [How workflows and agents choose their next steps](https://www.anthropic.com/engineering/building-effective-agents)

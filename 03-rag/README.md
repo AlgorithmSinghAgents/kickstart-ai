@@ -28,6 +28,10 @@ You can now explain the split. Cite page 12 for the amount and page 13 for the s
 
 </details>
 
+## Try another case
+
+[Use a fishing net to explain precision and recall](../casebook/README.md#a-fishing-net). You can also [replay four returns in the offline lab](../casebook/README.md#offline-lab).
+
 ## Further reading
 
 - [How retrieval works](https://platform.openai.com/docs/guides/retrieval)

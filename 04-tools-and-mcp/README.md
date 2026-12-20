@@ -26,6 +26,10 @@ Say that the current forecast is unavailable. Leave out the example’s 90% figu
 
 </details>
 
+## Try another case
+
+[Decide whether a refused action should run again](../casebook/README.md#a-refused-action).
+
 ## Further reading
 
 - [How applications run tool calls](https://platform.openai.com/docs/guides/function-calling)

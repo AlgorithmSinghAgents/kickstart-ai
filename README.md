@@ -17,6 +17,14 @@ Open a lesson for the exercise and sample answers. Each PDF works on its own. Th
 | [5. AI agents](05-agents/) | Which plan is cheapest when a price is missing? | [Read PDF](05-agents/05-agents.pdf) · [Download PPTX](05-agents/05-agents.pptx?raw=1) |
 | [6. Coding agents](06-coding-agents/) | Do 14 passing tests prove the reset email works? | [Read PDF](06-coding-agents/06-coding-agents.pdf) · [Download PPTX](06-coding-agents/06-coding-agents.pptx?raw=1) |
 
+## Classroom cases and offline lab
+
+[Try eight more cases](casebook/) from Ankit and Sachin’s study sessions. Decide which Portland a traveler means, grade a wrong answer that contains the right name, or trace what a shop does after an invalid payment.
+
+[Download the full course ZIP](https://github.com/AlgorithmSinghAgents/kickstart-ai/archive/refs/heads/main.zip) to try the **return lab**. Extract the ZIP and open `casebook/return-lab.html` in a browser. Can you save work without giving a phone buyer the TV return policy?
+
+[Case slides](casebook/classroom-cases.pdf) · [PowerPoint with notes](casebook/classroom-cases.pptx?raw=1) · [Lab instructions](casebook/README.md#offline-lab)
+
 ## In class
 
 Pause on the last slide of a lesson. Write your own answer, then compare it with a partner’s. Point to the exact words, numbers or actions that support your answer. Open the lesson folder to see a worked response and try the follow-up question.

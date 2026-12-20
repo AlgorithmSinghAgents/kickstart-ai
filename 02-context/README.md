@@ -26,6 +26,10 @@ Check whether the offer is still approved. If you only need the writing style, g
 
 </details>
 
+## Try another case
+
+[Decide what’s missing from a canceled flight request](../casebook/README.md#the-flight-to-portland).
+
 ## Further reading
 
 - [Writing clear instructions](https://platform.openai.com/docs/guides/prompt-engineering)

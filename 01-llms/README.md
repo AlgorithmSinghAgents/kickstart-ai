@@ -29,6 +29,10 @@ No. The invented distribution gives “Paris” a 92% chance of being the next t
 
 </details>
 
+## Try another case
+
+[Grade a wrong answer that mentions the right name](../casebook/README.md#grading-the-same-reply-twice).
+
 ## Further reading
 
 - [How text becomes tokens](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)

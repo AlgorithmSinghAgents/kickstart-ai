@@ -26,6 +26,10 @@ This demonstrates one user flow. A real login system needs engineering and secur
 
 </details>
 
+## Try another case
+
+[Trace an invalid payment through three files](../casebook/README.md#an-invalid-payment).
+
 ## Further reading
 
 - [Reviewing changes made by coding agents](https://docs.github.com/en/copilot/responsible-use/copilot-coding-agent)
