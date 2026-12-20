@@ -1,44 +1,20 @@
 # Retrieval-augmented generation (RAG)
 
-Find the passage that supports each part of an answer. See why a missing condition or page can change the advice.
+Slides 12–21 of Sachin Hegde’s *AI for Everyone*.
 
-[Read the 9 slides](03-rag.pdf) · [Download PowerPoint with speaker notes](03-rag.pptx?raw=1)
+[Read the PDF](03-rag.pdf) · [Download PowerPoint with speaker notes](03-rag.pptx?raw=1)
 
-**Sachin’s original slides**
+## Individual slides
 
-[The open-book exam](../sachin-slides/sachin-13.png) · [Retrieval and context](../sachin-slides/README.md#retrieval-and-context)
-
-## Answer with one page missing
-
-An employee asks how much leave they can take and whether they can split it. You have just one sentence from a fictional handbook.
-
-> Eligible employees receive 26 weeks of paid parental leave.
-
-<details>
-<summary>Compare your answer</summary>
-
-“If you qualify, page 12 says you receive 26 weeks of paid parental leave. I need the scheduling rule to tell you whether you can split it.”
-
-</details>
-
-## Change one detail
-
-Page 13 says leave may be taken in up to two blocks within 12 months. What changes?
-
-<details>
-<summary>See what changes</summary>
-
-You can now explain the split. Cite page 12 for the amount and page 13 for the schedule. You still need the eligibility rules to determine whether this person qualifies.
-
-</details>
-
-## Try another case
-
-[Use a fishing net to explain precision and recall](../casebook/README.md#a-fishing-net). You can also [replay four returns in the offline lab](../casebook/README.md#offline-lab).
-
-## Further reading
-
-- [How retrieval works](https://platform.openai.com/docs/guides/retrieval)
-- [Combining keyword and similarity search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview)
+- [12 · Give AI your knowledge](sachin-12.png)
+- [13 · RAG makes the exam open-book](sachin-13.png)
+- [14 · Embeddings turn meaning into numbers](sachin-14.png)
+- [15 · Search by meaning, not keywords](sachin-15.png)
+- [16 · RAG step 1: prepare the library](sachin-16.png)
+- [17 · RAG step 2: answer each question](sachin-17.png)
+- [18 · Example: an HR assistant](sachin-18.png)
+- [19 · Why RAG answers go wrong](sachin-19.png)
+- [20 · RAG, fine-tuning or paste it in?](sachin-20.png)
+- [21 · From RAG to context engineering](sachin-21.png)
 
 [All six lessons](../) · [Next lesson · Tools and MCP](../04-tools-and-mcp/)

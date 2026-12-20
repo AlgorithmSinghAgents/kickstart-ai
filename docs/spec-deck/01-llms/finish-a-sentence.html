@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>What does a large language model predict?</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1100px;
+    height: 900px;
+    overflow: hidden;
+    background: #131518;
+    color: #F2F3F5;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .slide {
+    width: 1100px;
+    height: 900px;
+    padding: 40px 46px 40px;
+    display: flex;
+    flex-direction: column;
+  }
+  h1 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+  }
+  .stage {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+
+  .stage {justify-content: flex-start; padding-top: 46px}
+  .definition {font-size:24px; line-height:1.42; max-width:930px; color:#D8DBE0; margin-top:21px}
+  table {width:100%; border-collapse:collapse; margin-top:73px; text-align:left}
+  th {font-weight:600; font-size:20px; color:#9EA4AE; padding-bottom:16px}
+  th:first-child {width:64%}
+  td {font-size:34px; letter-spacing:-.02em; line-height:1.25; padding:26px 0; border-top:1px solid #30343B}
+  td:last-child {color:#F06A63; font-weight:600}
+  .check {margin-top:70px; padding-top:25px; border-top:1px solid #6B717B}
+  h2 {font-size:24px; margin-bottom:14px}
+  ul {list-style:none}
+  li {font-size:20px; color:#D8DBE0; line-height:1.5; position:relative; padding-left:22px; margin-top:7px}
+  li::before {content:"•"; color:#9EA4AE; position:absolute; left:0}
+  b {color:#F5F5F5; font-weight:600}
+</style>
+</head>
+<body>
+  <main class="slide">
+    <section class="stage">
+      <h1>What does a large language model predict?</h1>
+      <p class="definition">A model predicts the next piece of text, then uses it to predict the next one.</p>
+      <table aria-label="Two possible sentence completions">
+        <thead><tr><th scope="col">What I type</th><th scope="col">What the model might add</th></tr></thead>
+        <tbody>
+          <tr><td>The capital of France is</td><td>Paris.</td></tr>
+          <tr><td>The payment status of invoice 104 is</td><td>paid.</td></tr>
+        </tbody>
+      </table>
+      <section class="check">
+        <h2>Can I tell the vendor we paid?</h2>
+        <ul>
+          <li>The model has <b>no access to our payment records</b> in this example.</li>
+          <li>I need to <b>check the ledger</b> before I tell the vendor we paid.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

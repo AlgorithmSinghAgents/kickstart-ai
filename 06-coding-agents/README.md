@@ -1,42 +1,18 @@
 # Coding agents
 
-Read a coding agent’s report and ask for a check that follows the user’s actual steps. This exercise uses a toy login page and a simulated inbox.
+Slides 29–36 of Sachin Hegde’s *AI for Everyone*.
 
-[Read the 9 slides](06-coding-agents.pdf) · [Download PowerPoint with speaker notes](06-coding-agents.pptx?raw=1)
+[Read the PDF](06-coding-agents.pdf) · [Download PowerPoint with speaker notes](06-coding-agents.pptx?raw=1)
 
-**Sachin’s original slides**
+## Individual slides
 
-[A worked example](../sachin-slides/sachin-34.png) · [Coding agents](../sachin-slides/README.md#coding-agents)
-
-## Review a proposed change
-
-The change adds a “Forgot password?” link and should email a reset link. All 14 tests pass, but the tests check only page layout. Write one review comment.
-
-<details>
-<summary>Compare your answer</summary>
-
-“Please use a test account to show that the reset message arrives in a simulated inbox and that opening its link takes the user to the reset page. Add a test that checks both steps.”
-
-</details>
-
-## Change one detail
-
-The inbox test passes. Is the change ready for a live login page?
-
-<details>
-<summary>See what changes</summary>
-
-This demonstrates one user flow. A real login system needs engineering and security review. Ask what happens when the link has expired or has already been used.
-
-</details>
-
-## Try another case
-
-[Trace an invalid payment through three files](../casebook/README.md#an-invalid-payment).
-
-## Further reading
-
-- [Reviewing changes made by coding agents](https://docs.github.com/en/copilot/responsible-use/copilot-coding-agent)
-- [OWASP guidance for password reset systems](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html)
+- [29 · Coding agents](sachin-29.png)
+- [30 · From autocomplete to agents](sachin-30.png)
+- [31 · The loop, aimed at code](sachin-31.png)
+- [32 · What’s inside a coding agent](sachin-32.png)
+- [33 · The coding agent landscape](sachin-33.png)
+- [34 · A worked example, step by step](sachin-34.png)
+- [35 · What non-engineers can build now](sachin-35.png)
+- [36 · Six habits for working with agents](sachin-36.png)
 
 [All six lessons](../)
