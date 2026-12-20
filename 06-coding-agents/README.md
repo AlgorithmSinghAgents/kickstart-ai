@@ -4,6 +4,10 @@ Read a coding agent’s report and ask for a check that follows the user’s act
 
 [Read the 9 slides](06-coding-agents.pdf) · [Download PowerPoint with speaker notes](06-coding-agents.pptx?raw=1)
 
+**Sachin’s original slides**
+
+[A worked example](../sachin-slides/sachin-34.png) · [Coding agents](../sachin-slides/README.md#coding-agents)
+
 ## Review a proposed change
 
 The change adds a “Forgot password?” link and should email a reset link. All 14 tests pass, but the tests check only page layout. Write one review comment.

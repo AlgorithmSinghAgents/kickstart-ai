@@ -1,8 +1,12 @@
-# Large language models
+# Introduction to LLMs
 
 See how a model uses tokens to finish a sentence. Decide when you need a separate source to check an answer.
 
 [Read the 6 slides](01-llms.pdf) · [Download PowerPoint with speaker notes](01-llms.pptx?raw=1)
+
+**Sachin’s original slides**
+
+[Where LLMs fit in the AI family](../sachin-slides/sachin-04.png) · [How an LLM predicts text](../sachin-slides/sachin-05.png) · [Full chapter](../sachin-slides/README.md#how-llms-work)
 
 ## Finish the sentence
 

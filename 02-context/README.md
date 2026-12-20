@@ -4,6 +4,10 @@ Choose what the model should see before it writes. Check a draft against the fac
 
 [Read the 6 slides](02-context.pdf) · [Download PowerPoint with speaker notes](02-context.pptx?raw=1)
 
+**Sachin’s original slides**
+
+[The context window](../sachin-slides/sachin-09.png) · [Writing a prompt](../sachin-slides/sachin-11.png) · [Context engineering](../sachin-slides/sachin-21.png)
+
 ## Edit the launch post
 
 You are writing a short post for finance managers. The approved brief says the new feature lets finance teams send invoices. A draft claims it cuts invoicing time in half. Rewrite it and give the reader one action to take.

@@ -4,6 +4,10 @@ Trace a forecast request from the model to a working service. See how an app can
 
 [Read the 6 slides](04-tools-and-mcp.pdf) · [Download PowerPoint with speaker notes](04-tools-and-mcp.pptx?raw=1)
 
+**Sachin’s original slides**
+
+[Tool calls](../sachin-slides/sachin-23.png) · [MCP](../sachin-slides/sachin-24.png)
+
 ## Draw the approval boundary
 
 A class organizer asks an assistant to check the Paris forecast and draft an email for a trip. The app has access to a weather service and an email account. Name the last action it can take under that request.

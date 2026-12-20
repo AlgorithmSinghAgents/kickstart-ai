@@ -84,7 +84,7 @@ The TV on day 10 qualifies, while the TV on day 16 does not. Reusing the rule ha
 
 ## Grading the same reply twice
 
-Slide 7 · [Large language models](../01-llms/)
+Slide 7 · [Introduction to LLMs](../01-llms/)
 
 Jo won the race. An assistant answered, “Jo ran well, but Mia won.” One grader checks whether the reply mentions Jo. The other checks who the reply says won. Which grader gives credit?
 

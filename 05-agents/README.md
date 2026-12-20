@@ -4,6 +4,10 @@ Follow the decisions an agent makes after an unsuccessful search. Decide when it
 
 [Read the 7 slides](05-agents.pdf) · [Download PowerPoint with speaker notes](05-agents.pptx?raw=1)
 
+**Sachin’s original slides**
+
+[The agent loop](../sachin-slides/sachin-26.png) · [AI agents](../sachin-slides/README.md#ai-agents)
+
 ## Write a conclusion you can defend
 
 An agent has reached its search limit. Comparable monthly plans cost $20 at A and $25 at B. The page for C never loaded. The agent says A is the cheapest of all three. What can you report?

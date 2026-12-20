@@ -4,6 +4,10 @@ Find the passage that supports each part of an answer. See why a missing conditi
 
 [Read the 9 slides](03-rag.pdf) · [Download PowerPoint with speaker notes](03-rag.pptx?raw=1)
 
+**Sachin’s original slides**
+
+[The open-book exam](../sachin-slides/sachin-13.png) · [Retrieval and context](../sachin-slides/README.md#retrieval-and-context)
+
 ## Answer with one page missing
 
 An employee asks how much leave they can take and whether they can split it. You have just one sentence from a fictional handbook.
